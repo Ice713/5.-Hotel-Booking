@@ -17,7 +17,7 @@ namespace _5.Hotel_Booking
 
         public override string ShowDetails()
         {
-            return base.ShowDetails() + $"\nAmenities: {Amenities}";
+            return base.ShowDetails() + $"\nDeluxe: {Amenities}";
         }
 
 
