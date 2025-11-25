@@ -65,7 +65,13 @@
             // 
             // numericUpDownPrice
             // 
+            this.numericUpDownPrice.DecimalPlaces = 2;
             this.numericUpDownPrice.Location = new System.Drawing.Point(201, 146);
+            this.numericUpDownPrice.Maximum = new decimal(new int[] {
+            -727379969,
+            232,
+            0,
+            0});
             this.numericUpDownPrice.Name = "numericUpDownPrice";
             this.numericUpDownPrice.Size = new System.Drawing.Size(120, 20);
             this.numericUpDownPrice.TabIndex = 3;
