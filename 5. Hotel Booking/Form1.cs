@@ -16,5 +16,19 @@ namespace _5.Hotel_Booking
         {
             InitializeComponent();
         }
+
+        private void buttonShowDetails_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                Room room = new DeluxeRoom(textBoxRoom.Text, Convert.ToDecimal(numericUpDownPrice.Text), "Free breakfast");
+
+                MessageBox.Shw(room.ShowDetails(), "Booking Details", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            catch (Exception ex) {
+            {
+                    MessageBox.Show(ex.Message);
+            }
+        }
     }
 }

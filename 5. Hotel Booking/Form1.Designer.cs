@@ -99,6 +99,7 @@
             this.buttonShowDetails.TabIndex = 6;
             this.buttonShowDetails.Text = "Show Details";
             this.buttonShowDetails.UseVisualStyleBackColor = true;
+            this.buttonShowDetails.Click += new System.EventHandler(this.buttonShowDetails_Click);
             // 
             // Form1
             // 
