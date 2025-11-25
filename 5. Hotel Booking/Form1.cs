@@ -21,11 +21,19 @@ namespace _5.Hotel_Booking
         {
             try
             {
-                Room room = new DeluxeRoom(textBoxRoom.Text, Convert.ToDecimal(numericUpDownPrice.Text), "Free breakfast");
+                Room room;
+                if (checkBoxDeluxe.Checked)
+                {
+                    room = new DeluxeRoom(textBoxRoom.Text, Convert.ToDecimal(numericUpDownPrice.Text), "Free breakfast");
+                }
+                else
+                {
+                    room = new Room(textBoxRoom.Text, Convert.ToDecimal(numericUpDownPrice.Text));
+                }
 
-                MessageBox.Shw(room.ShowDetails(), "Booking Details", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(room.ShowDetails(), "Booking Details", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
-            catch (Exception ex) {
+            catch (Exception ex) 
             {
                     MessageBox.Show(ex.Message);
             }
